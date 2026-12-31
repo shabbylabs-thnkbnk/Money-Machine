@@ -49,13 +49,12 @@ ol.st li{display:flex;gap:10px;padding:7px 0}
 path.a{stroke-dasharray:1;animation:dr .7s both}@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){path.a{animation:none}}
 </style><link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#042e28">
-<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#00463c">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="apple-mobile-web-app-title" content="Money Machine">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Money machine">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head><body>
 <section class="band go"><div class="in">
 <h1>Money machine</h1>
@@ -80,8 +79,14 @@ path.a{stroke-dasharray:1;animation:dr .7s both}@keyframes dr{from{stroke-dashof
 <p>Add these three: who is buying and who is selling? Are they paying with old money or new money? What happens to the price?</p>
 <h2 style="margin-top:36px">Why the Fed's money can vanish</h2>
 <p>The money in a bank's wallet is the Fed's own promise. When a promise comes back to the one who made it, there is nothing left to owe, so it is cancelled. A loan works the same way: the bank made the money by promising it, and repayment cancels it.</p>
-
-<p>Simplified for practice. Interest, fees and rules on capital are left out, and all amounts are made up.</p>
+<h2 style="margin-top:36px">How the bank earns a living — the spread</h2>
+<p>Everything above shows how a bank <em>creates and moves</em> money. This is the other half: how it <em>makes</em> money. They are two different layers running on the very same loan.</p>
+<p>A bank is a store, and its product is money. It <b>buys money wholesale</b> — cheap — from savers, paying them a little interest. Then it <b>sells that money retail</b> — dear — to borrowers, charging them more. The gap it keeps is the <b>spread</b>.</p>
+<p>So the interest a saver earns is not a gift. It is paid <em>out of</em> what borrowers pay in — wholesale in, retail out, keep the difference:</p>
+<div style="display:grid;grid-template-columns:auto 1fr;gap:8px 14px;max-width:430px;margin:14px 0 6px;align-items:center;font-weight:600"><span>Charges borrowers</span><span style="background:#e6f5c8;color:#00352d;border-radius:8px;padding:6px 11px">6% &nbsp;·&nbsp; retail, dear</span><span>Pays savers</span><span style="background:#ff8a76;color:#3a0b02;border-radius:8px;padding:6px 11px">1% &nbsp;·&nbsp; wholesale, cheap</span><span>Bank keeps</span><span style="border:2px solid #e6f5c8;border-radius:8px;padding:6px 11px">5% &nbsp;·&nbsp; the spread</span></div>
+<p><b>Two layers, not a double-dip.</b> Making the loan (shown above) conjures the money from nothing — no saver's cash is used up. Earning the spread is the separate paycheck on top. That profit piles up as the bank's <b>capital</b>, the cushion that absorbs defaults: run out of cash to pay today and you are <em>illiquid</em>; lose more than your capital and you are <em>insolvent</em>.</p>
+<p>To zoom out to the whole system, open <a href="https://claude.ai/artifact/7jjoDZtwZNF23Yt3m5ov8g">Market plumbing</a>.</p>
+<p>Simplified for practice: the interactive map above leaves out interest, fees and capital rules, and all amounts are made up. How interest actually earns the bank its living is covered in <b>the spread</b> section just above.</p>
 </div></section>
 <script>
 {
@@ -146,5 +151,5 @@ const start=d=>{if(d&&d.e&&E.some(x=>x.k==d.e))z=d;draw()};
 window.claude?.hot?.snapshot?.(()=>z);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
 }
-</script><script>if('serviceWorker'in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
+</script><script>if("serviceWorker"in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body></html>
